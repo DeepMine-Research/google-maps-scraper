@@ -1,0 +1,30 @@
+{
+  "selinsgrove-pa": {
+    "searchStringsArray": [
+      "coffee shops"
+    ],
+    "locationQuery": "Selinsgrove, PA",
+    "countryCode": "us",
+    "maxCrawledPlacesPerSearch": 10,
+    "scrapeContacts": false,
+    "language": "en",
+    "maxReviews": 0,
+    "reviewsSort": "mostRelevant",
+    "scrapeReviewsPersonalData": false,
+    "maxImages": 0
+  },
+  "austin-hair-salons": {
+    "searchStringsArray": [
+      "hair salons"
+    ],
+    "locationQuery": "Austin, TX",
+    "countryCode": "us",
+    "maxCrawledPlacesPerSearch": 10,
+    "scrapeContacts": true,
+    "language": "en",
+    "maxReviews": 0,
+    "reviewsSort": "mostRelevant",
+    "scrapeReviewsPersonalData": false,
+    "maxImages": 0
+  }
+}

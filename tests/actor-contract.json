@@ -1,0 +1,203 @@
+{
+  "actor": "deepmine/google-maps-scraper",
+  "verifiedDate": "2026-11-30",
+  "input": {
+    "type": "object",
+    "properties": {
+      "searchStringsArray": {
+        "type": "array"
+      },
+      "locationQuery": {
+        "type": "string"
+      },
+      "maxCrawledPlacesPerSearch": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "scrapeContacts": {
+        "type": "boolean"
+      },
+      "language": {
+        "type": "string"
+      },
+      "categoryFilterWords": {
+        "type": "array"
+      },
+      "searchMatching": {
+        "type": "string",
+        "enum": [
+          "all",
+          "only_includes",
+          "only_exact"
+        ]
+      },
+      "placeMinimumStars": {
+        "type": "string",
+        "enum": [
+          "",
+          "two",
+          "twoAndHalf",
+          "three",
+          "threeAndHalf",
+          "four",
+          "fourAndHalf"
+        ]
+      },
+      "website": {
+        "type": "string",
+        "enum": [
+          "allPlaces",
+          "withWebsite",
+          "withoutWebsite"
+        ]
+      },
+      "skipClosedPlaces": {
+        "type": "boolean"
+      },
+      "startUrls": {
+        "type": "array"
+      },
+      "placeIds": {
+        "type": "array"
+      },
+      "countryCode": {
+        "type": "string"
+      },
+      "city": {
+        "type": "string"
+      },
+      "state": {
+        "type": "string"
+      },
+      "county": {
+        "type": "string"
+      },
+      "postalCode": {
+        "type": "string"
+      },
+      "customGeolocation": {
+        "type": "object"
+      },
+      "maxReviews": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "reviewsSort": {
+        "type": "string",
+        "enum": [
+          "newest",
+          "mostRelevant",
+          "highestRanking",
+          "lowestRanking"
+        ]
+      },
+      "reviewsStartDate": {
+        "type": "string"
+      },
+      "reviewsEndDate": {
+        "type": "string"
+      },
+      "reviewsFilterString": {
+        "type": "string"
+      },
+      "reviewsOrigin": {
+        "type": "string",
+        "enum": [
+          "all",
+          "google"
+        ]
+      },
+      "maxImages": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "photosPerCategory": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 10
+      },
+      "scrapeReviewsPersonalData": {
+        "type": "boolean"
+      },
+      "proxyConfiguration": {
+        "type": "object"
+      }
+    },
+    "additionalProperties": false
+  },
+  "sampleFields": {
+    "type": "object",
+    "required": [
+      "title",
+      "categoryName",
+      "city",
+      "countryCode",
+      "totalScore",
+      "reviewsCount",
+      "placeId",
+      "location",
+      "url"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "title": {
+        "type": "string"
+      },
+      "categoryName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "city": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "countryCode": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "totalScore": {
+        "type": [
+          "number",
+          "null"
+        ]
+      },
+      "reviewsCount": {
+        "type": [
+          "integer",
+          "null"
+        ]
+      },
+      "placeId": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "location": {
+        "type": [
+          "object",
+          "null"
+        ]
+      },
+      "url": {
+        "type": "string"
+      }
+    }
+  },
+  "events": {
+    "apify-default-dataset-item": {
+      "FREE": 0.00049,
+      "BRONZE": 0.00045,
+      "SILVER": 0.00039,
+      "GOLD": 0.00029,
+      "PLATINUM": 0.00029,
+      "DIAMOND": 0.00029
+    }
+  }
+}
