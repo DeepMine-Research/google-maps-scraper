@@ -2,7 +2,22 @@
 
 Search Google Maps for local businesses and get structured place listings, ratings, coordinates, and contact fields. The Python, Node.js, curl, n8n, and MCP examples call [`deepmine/google-maps-scraper`](https://apify.com/deepmine/google-maps-scraper) on Apify.
 
-**GitHub topics:** `google-maps-scraper` `google-maps-api` `google-places-api` `mcp-server` `n8n-workflow` `lead-generation` `apify-actor` `web-scraping`
+**GitHub topics:** `apify` `apify-actor` `web-scraping` `google-maps-scraper` `google-maps-api` `google-places-api` `google-maps-leads` `lead-generation` `local-seo` `mcp` `n8n` `python`
+
+<!-- price-sync: actor=deepmine/google-maps-scraper -->
+> **All-in price, checked December 15, 2026:** [Google Maps Scraper](https://apify.com/deepmine/google-maps-scraper) costs $0.07 on Free and $0.05 on Business per 1,000 places, website emails, phones and social links included, with no start fee.
+>
+> For comparison, `compass/crawler-google-places` lists $4.00 on Free and $1.50 on Business per 1,000 places, before its paid add-ons.
+>
+> **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
+
+Try it with your `APIFY_TOKEN` set. The run stops at $0.05:
+
+```bash
+curl -s -X POST "https://api.apify.com/v2/acts/deepmine~google-maps-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=0.05" \
+  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
+  -d '{"searchStringsArray":["coffee shops"],"locationQuery":"Austin, TX","maxCrawledPlacesPerSearch":20}'
+```
 
 ## How it works
 
