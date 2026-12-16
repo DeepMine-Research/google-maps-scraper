@@ -98,7 +98,7 @@ USD per 1,000 results or events, checked against [Apify pricing](https://apify.c
 
 | Event | FREE | BRONZE | SILVER | GOLD |
 | --- | ---: | ---: | ---: | ---: |
-| Base (places) | $0.49 | $0.45 | $0.39 | $0.29 |
+| Base (places) | $0.07 | $0.07 | $0.06 | $0.05 |
 
 Website contacts, reviews, and photos are included in the place event when requested. See the Store page for current rates.
 
@@ -131,7 +131,7 @@ Look for `openingHours` when published. Set `maxReviews` above zero to request r
 
 ### How much do 10,000 places cost?
 
-The place events cost $4.50 on BRONZE or $2.90 on GOLD.
+The place events cost $0.70 on BRONZE or $0.50 on GOLD.
 
 ### Can I export the results to a spreadsheet?
 
