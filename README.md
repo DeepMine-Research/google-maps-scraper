@@ -1,14 +1,33 @@
 # Google Maps Scraper
 
+## Switch from Compass in 10 seconds
+
+**From $0.05/1K places, all-in, $0 start, no login. 30x cheaper than the most used Google Maps scraper on Apify.** Change one Actor ID and keep your input:
+
+```diff
+- run = client.actor("compass/crawler-google-places").call(run_input=run_input)
++ run = client.actor("deepmine/google-maps-scraper").call(run_input=run_input)
+```
+
+<!-- price-sync: actor=deepmine/google-maps-scraper -->
+| Price per 1,000 places | This Actor | `compass/crawler-google-places` | Cheaper |
+| --- | ---: | ---: | ---: |
+| Free | **$0.07** | $4.00 | 57x |
+| Starter | **$0.07** | $3.00 | 42x |
+| Scale | **$0.06** | $2.00 | 33x |
+| Business | **$0.05** | $1.50 | 30x |
+| Start fee | **$0** | $0.00005 per GB of memory | |
+
+USD per 1,000 places, Apify Store list prices checked December 22, 2026. The headline is the smallest gap of the four plans, rounded down. Add-ons of the other Actor are left out. You need an Apify account and token to run it.
+
+**Input mapping:** `searchStringsArray`, `locationQuery`, `maxCrawledPlacesPerSearch`, `startUrls`, `placeIds` and `maxReviews` keep their names. Website emails, phones, social links and every filter are in the price. Not offered: named employee leads and AI competitor analysis.
+
+**Ready to import:** [n8n](https://github.com/Preternix/apify-n8n-templates/blob/main/drop-in/n8n/google-maps.json), [Make](https://github.com/Preternix/apify-n8n-templates/blob/main/drop-in/make/google-maps.json) and [MCP](https://github.com/Preternix/apify-n8n-templates/blob/main/drop-in/mcp/google-maps.json) files for this job, the [switch guide](https://preternix.com/switch/google-maps/) on [preternix.com](https://preternix.com), or [all templates](https://preternix.com/templates/).
+
 Search Google Maps for local businesses and get structured place listings, ratings, coordinates, and contact fields. The Python, Node.js, curl, n8n, and MCP examples call [`deepmine/google-maps-scraper`](https://apify.com/deepmine/google-maps-scraper) on Apify.
 
 **GitHub topics:** `apify` `apify-actor` `web-scraping` `google-maps-scraper` `google-maps-api` `google-places-api` `google-maps-leads` `lead-generation` `local-seo` `mcp` `n8n` `python`
 
-<!-- price-sync: actor=deepmine/google-maps-scraper -->
-> **All-in price, checked December 15, 2026:** [Google Maps Scraper](https://apify.com/deepmine/google-maps-scraper) costs $0.07 on Free and $0.05 on Business per 1,000 places, website emails, phones and social links included, with no start fee.
->
-> For comparison, `compass/crawler-google-places` lists $4.00 on Free and $1.50 on Business per 1,000 places, before its paid add-ons.
->
 > **Running 100k+ rows a month?** Email [enterprise@preternix.com](mailto:enterprise@preternix.com) for a free 1,000-row side-by-side test and a Business plan cost projection.
 
 ## Copy-paste quickstart
@@ -165,9 +184,9 @@ See the [Actor page](https://apify.com/deepmine/google-maps-scraper) for more fi
 
 ## Pricing
 
-USD per 1,000 results or events, checked against [Apify pricing](https://apify.com/deepmine/google-maps-scraper/pricing) on December 15, 2026 (UTC). The table uses the API's tier names. Your Apify account tier determines the rate.
+USD per 1,000 results or events, checked against [Apify pricing](https://apify.com/deepmine/google-maps-scraper/pricing) on December 22, 2026. Your Apify plan sets the price.
 
-| Event | FREE | BRONZE | SILVER | GOLD |
+| Event | Free | Starter | Scale | Business |
 | --- | ---: | ---: | ---: | ---: |
 | Base (places) | $0.07 | $0.07 | $0.06 | $0.05 |
 
@@ -202,7 +221,7 @@ Look for `openingHours` when published. Set `maxReviews` above zero to request r
 
 ### How much do 10,000 places cost?
 
-The place events cost $0.70 on BRONZE or $0.50 on GOLD.
+The place events cost $0.70 on Starter or $0.50 on Business.
 
 ### Can I export the results to a spreadsheet?
 
